@@ -69,6 +69,8 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-id="AnhuiTV.cn@SD" group-title="其他",Anhui TV [1080p]
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" group-title="其他",BRTV Kaku Childrens Channel [1080p]
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="其他",CGTN [1080p]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="其他",CGTN [1080p]
