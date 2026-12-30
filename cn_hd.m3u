@@ -85,6 +85,8 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-id="TonghuaTV.cn@SD" group-title="其他",Tonghua TV [1080p]
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" group-title="卫视台",Beijing Satellite TV HD [2160p]
+http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 #EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn@SD" group-title="卫视台",Shenzhen Satellite TV [2160p]
 https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" group-title="卫视台",BRTV 北京卫视 [1080p]
